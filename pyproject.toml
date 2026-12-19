@@ -1,0 +1,10 @@
+[project]
+name = "insta360-studio-bridge"
+version = "0.1.1"
+description = "Local MCP server for Insta360 Studio projects on macOS"
+license = "MIT"
+requires-python = ">=3.12,<3.14"
+dependencies = ["mcp>=1.20,<2", "numpy>=2,<3", "av>=14,<20", "pillow>=11,<14"]
+
+[tool.uv]
+package = false
